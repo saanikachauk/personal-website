@@ -6,40 +6,135 @@
   <meta name="description" content="Saanika Chauk’s personal website.">
   <title>Saanika Chauk</title>
   <style>
+    @font-face {
+      font-family: Winkle;
+      src: url("assets/Winkle-Regular.ttf") format("truetype");
+      font-display: swap;
+    }
+
     :root {
-      color-scheme: light dark;
-      font-family: system-ui, sans-serif;
-      line-height: 1.6;
+      --coffee: #2f1e05;
+      --blue: #83bcff;
+      --paper: #f8f5e9;
+      --indigo: #222e50;
+      --grid: rgb(47 30 5 / 48%);
+      color: var(--coffee);
+      background: var(--paper);
+      font-family: ui-monospace, "Courier New", monospace;
     }
 
-    body {
-      margin: 0;
-      background: Canvas;
-      color: CanvasText;
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: clamp(3rem, 17svh, 9rem) 1rem 2rem;
+      view-timeline-name: --hero;
+      text-align: center;
+      background-color: var(--paper);
+      background-image:
+        linear-gradient(to right, var(--grid) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+      background-size: clamp(28px, 3.2vw, 46px) clamp(32px, 3.6vw, 52px);
+      background-position: center center;
     }
 
-    main {
-      max-width: 42rem;
-      margin-inline: auto;
-      padding: clamp(4rem, 15vh, 10rem) 1.5rem 3rem;
+    .hero-content { display: grid; justify-items: center; }
+    .doodle {
+      position: relative;
+      width: clamp(9rem, 31svh, 15.75rem);
+      aspect-ratio: 1;
+      margin: 0 0 clamp(.7rem, 3svh, 1.6rem);
     }
+
+    .doodle img { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .doodle .smile { transform: translateX(-3%); }
+    .doodle .wink { opacity: 0; transform: translateX(3%); }
+    .doodle:hover .wink { opacity: 1; }
+    .doodle:hover .smile { opacity: 0; }
 
     h1 {
-      margin: 0 0 1rem;
-      font-size: clamp(2.5rem, 8vw, 5rem);
-      line-height: 1.05;
-      letter-spacing: -0.04em;
+      margin: 0;
+      color: var(--indigo);
+      font: normal clamp(2.1rem, 5.65vw, 3.5rem)/1 Winkle, system-ui, sans-serif;
+      text-transform: uppercase;
     }
 
-    p {
-      font-size: 1.125rem;
+    .role {
+      margin: clamp(.9rem, 3.4svh, 1.8rem) 0 0;
+      font-size: clamp(1.2rem, 4.6vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1.04;
+    }
+
+    .role span { display: block; }
+    .w3-animate-opacity { animation: appear .72s ease-out both; }
+    .role-fade { animation-delay: .7s; }
+    @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+
+    .below {
+      position: relative;
+      display: grid;
+      min-height: 62svh;
+      align-content: center;
+      justify-items: center;
+      gap: 1rem;
+      padding: 4rem 1.5rem;
+      color: var(--indigo);
+      background: var(--blue);
+      text-align: center;
+    }
+
+    .below h2 { margin: 0; font-size: clamp(1.6rem, 5vw, 2.5rem); }
+    .below a { color: inherit; text-underline-offset: .22em; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      @supports (animation-timeline: view()) {
+        .hero-content {
+          animation: hero-exit linear both;
+          animation-timeline: --hero;
+          animation-range: exit 0% exit 75%;
+        }
+
+        .below > * {
+          animation: section-enter ease-out both;
+          animation-timeline: view();
+          animation-range: entry 0% entry 90%;
+        }
+      }
+    }
+
+    @keyframes hero-exit { to { opacity: 0; transform: translateY(-3rem); } }
+    @keyframes section-enter { from { opacity: 0; transform: translateY(1.5rem); } }
+    @media (prefers-reduced-motion: reduce) {
+      .w3-animate-opacity { animation: none; }
     }
   </style>
 </head>
 <body>
   <main>
-    <h1>Saanika Chauk</h1>
-    <p>Welcome to my personal website.</p>
+    <section class="hero" aria-labelledby="site-title">
+      <div class="hero-content">
+        <figure class="doodle">
+          <img class="smile" src="assets/tan_doodle_normal.png" alt="A hand-drawn portrait of Saanika" width="400" height="400">
+          <img class="wink" src="assets/tan_doodle_winking.png" alt="" width="400" height="400">
+        </figure>
+        <div class="w3-animate-opacity">
+          <h1 id="site-title">Saanika Chauk</h1>
+        </div>
+        <div class="w3-animate-opacity role-fade">
+          <p class="role"><span>Software Engineer</span><span>&amp;</span><span>Creative!</span></p>
+        </div>
+      </div>
+    </section>
+    <section class="below" aria-labelledby="work-title">
+      <h2 id="work-title">Projects</h2>
+      <a href="https://github.com/saanikachauk">Find me on GitHub</a>
+    </section>
   </main>
 </body>
 </html>
