@@ -1,0 +1,19 @@
+@font-face {
+  font-family: Winkle;
+  src: url("../assets/Winkle-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+:root {
+  --coffee: #2f1e05;
+  --blue: #83bcff;
+  --paper: #f8f5e9;
+  --indigo: #222e50;
+  --grid: rgb(47 30 5 / 48%);
+  color: var(--coffee);
+  background: var(--paper);
+  font-family: ui-monospace, "Courier New", monospace;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
