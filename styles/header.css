@@ -1,0 +1,57 @@
+.portfolio-header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem 1.5rem;
+  padding: .75rem clamp(1rem, 4vw, 3rem);
+  background: var(--coffee);
+  color: var(--paper);
+}
+
+.portfolio-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem clamp(.65rem, 2.5vw, 1.75rem);
+  font-size: .875rem;
+}
+
+.portfolio-header a {
+  color: inherit;
+  text-decoration: none;
+  text-underline-offset: .25em;
+}
+
+.portfolio-header a:hover,
+.portfolio-header a[aria-current="page"] { text-decoration: underline; }
+.portfolio-header a:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
+
+.portfolio-name {
+  flex: none;
+  font: clamp(1.65rem, 3vw, 2.25rem)/1 Winkle, system-ui, sans-serif;
+}
+
+#portfolio-folder {
+  position: relative;
+  padding-block-start: 5rem;
+}
+
+.portfolio-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+.portfolio-page .projects { flex: 1; min-height: auto; }
+
+@media (max-width: 32rem) {
+  .portfolio-header { column-gap: .65rem; }
+  .portfolio-header nav { display: grid; grid-template-columns: repeat(2, auto); }
+  .portfolio-name {
+    flex: 0 1 auto;
+    font-size: clamp(1.35rem, 4.5vw, 1.65rem);
+  }
+}

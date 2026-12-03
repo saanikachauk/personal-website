@@ -6,8 +6,10 @@
   <meta name="description" content="Saanika Chauk personal website.">
   <title>Saanika Chauk</title>
   <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/header.css">
   <link rel="stylesheet" href="styles/intro.css">
-  <link rel="stylesheet" href="styles/projects.css">
+  <link rel="stylesheet" href="styles/about.css">
+  <link rel="stylesheet" href="styles/folder.css">
   <link rel="stylesheet" href="styles/animations.css">
 </head>
 <body>
@@ -26,10 +28,68 @@
         </div>
       </div>
     </section>
-    <section class="projects" aria-labelledby="work-title">
-      <h2 id="work-title">Projects</h2>
-      <a href="https://github.com/saanikachauk">Find me on GitHub</a>
+    <header class="portfolio-header">
+      <a class="portfolio-name" href="index.html">Saanika Chauk</a>
+      <nav aria-label="Portfolio pages">
+        <a href="projects.html">Projects</a>
+        <a href="experience.html">Experience</a>
+        <a href="education.html">Education</a>
+        <a href="contact.html">Contact Me</a>
+      </nav>
+    </header>
+    <section class="about" aria-labelledby="about-title">
+      <div class="about-layout">
+        <div class="about-id" aria-label="Saanika Chauk’s academic profile">
+          <span class="about-clip" aria-hidden="true">
+            <img src="assets/polka-dot-clip.jpg" alt="" width="736" height="736">
+          </span>
+          <div class="about-portrait">
+            <img src="assets/graduation-portrait.jpg" alt="Saanika in her graduation cap and gown" width="900" height="1200">
+          </div>
+          <div class="about-id-details">
+            <p class="about-id-name">Saanika Chauk</p>
+            <dl>
+              <dt>University</dt>
+              <dd>Carnegie Mellon University</dd>
+              <dt>Major</dt>
+              <dd>Information Systems</dd>
+              <dt>Minors</dt>
+              <dd>Computer Science<br>Business Administration</dd>
+            </dl>
+          </div>
+        </div>
+        <div class="about-copy">
+          <div class="about-heading">
+            <h2 id="about-title">About Me</h2>
+            <img class="about-rays" src="assets/halftone-rays.jpg" alt="" width="736" height="736">
+          </div>
+          <!-- Replace this paragraph with your bio. -->
+          <p>Coming soon.</p>
+          <img class="about-stars" src="assets/paper-stars.jpg" alt="" width="499" height="501">
+        </div>
+      </div>
+    </section>
+    <section id="portfolio-folder" class="folder-stage" aria-label="Portfolio navigation">
+      <details class="portfolio-folder">
+        <summary>
+          <span class="folder-art" aria-hidden="true">
+            <span class="folder-back"></span>
+            <span class="folder-page"></span>
+            <span class="folder-front"></span>
+          </span>
+          <span class="folder-action folder-open-label">open me!</span>
+          <span class="folder-action folder-close-label">close folder</span>
+        </summary>
+        <nav class="folder-items" aria-label="Portfolio sections">
+          <a href="projects.html"><img class="folder-icon" src="assets/smiski-projects.png" alt="" width="249" height="275">Projects</a>
+          <a href="experience.html"><img class="folder-icon" src="assets/smiski-experience.png" alt="" width="496" height="736">Experience</a>
+          <a href="education.html"><img class="folder-icon" src="assets/smiski-education.png" alt="" width="229" height="458">Education</a>
+          <a href="contact.html"><img class="folder-icon" src="assets/smiski-contact.png" alt="" width="402" height="636">Contact Me</a>
+        </nav>
+      </details>
     </section>
   </main>
+  <script src="scripts/intro.js"></script>
+  <script src="scripts/folder.js"></script>
 </body>
 </html>

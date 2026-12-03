@@ -1,17 +1,21 @@
 .intro {
   position: relative;
+  z-index: 2;
   min-height: 100vh;
   min-height: 100svh;
   display: grid;
   place-items: center;
   padding: clamp(3rem, 17svh, 9rem) 1rem 2rem;
-  view-timeline-name: --intro;
   text-align: center;
   background-color: var(--paper);
   background-image:
     linear-gradient(to right, var(--grid) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
-  background-size: clamp(28px, 3.2vw, 46px) clamp(32px, 3.6vw, 52px);
+    linear-gradient(to bottom, var(--grid) 1px, transparent 1px),
+    url("../assets/paper-grain.png");
+  background-size:
+    clamp(28px, 3.2vw, 46px) clamp(32px, 3.6vw, 52px),
+    clamp(28px, 3.2vw, 46px) clamp(32px, 3.6vw, 52px),
+    192px 192px;
   background-position: center center;
 }
 
@@ -44,3 +48,20 @@ h1 {
 }
 
 .role span { display: block; }
+
+.intro[hidden] { display: none; }
+.intro-scroll-lock { overflow: hidden; }
+
+/* The opening cover sits above the page until the first scroll. */
+.intro.is-cover {
+  position: fixed;
+  inset: 0;
+  min-height: 0;
+  z-index: 3;
+  transition: transform .72s cubic-bezier(.65, 0, .25, 1);
+}
+
+.intro.is-leaving {
+  transform: translateY(-100%);
+  pointer-events: none;
+}
