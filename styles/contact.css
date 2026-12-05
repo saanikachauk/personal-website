@@ -22,12 +22,17 @@
 
 .contact-page .contact-note {
   display: inline-block;
-  margin-top: 1.3rem;
-  padding: .38rem .85rem;
+  position: relative;
+  z-index: 1;
+  margin-block-start: .15rem;
+  margin-inline-start: clamp(.3rem, 2.5vw, 1.75rem);
+  padding: .6em 1.1em;
+  font-size: clamp(1.15rem, 2.8vw, 1.8rem);
+  line-height: 1.15;
   background: var(--blue);
   color: var(--indigo);
   font-weight: 600;
-  transform: rotate(-5deg);
+  transform: rotate(-7deg);
   clip-path: polygon(2% 5%, 98% 0, 97% 31%, 100% 60%, 98% 95%, 1% 100%, 3% 63%, 0 29%);
 }
 

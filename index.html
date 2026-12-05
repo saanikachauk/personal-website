@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="styles/base.css">
   <link rel="stylesheet" href="styles/header.css">
   <link rel="stylesheet" href="styles/intro.css">
+  <link rel="stylesheet" href="styles/react-bits-rotating-text.css">
   <link rel="stylesheet" href="styles/about.css">
   <link rel="stylesheet" href="styles/folder.css">
   <link rel="stylesheet" href="styles/animations.css">
@@ -41,8 +42,22 @@
       <div class="about-layout">
         <div class="about-copy">
           <h2 id="about-title">Hi, I'm Saanika!</h2>
-          <!-- Replace this paragraph with your bio. -->
-          <p>I’m Saanika, a software engineer and creative.</p>
+          <div class="about-role">
+            <p class="about-role-motion" aria-hidden="true">
+              <span>I am a</span>
+              <span id="about-role-react" class="about-role-react"></span>
+              <span class="about-role-window">
+                <span class="about-role-track">
+                  <span>creative</span>
+                  <span>software engineer</span>
+                  <span>baker</span>
+                  <span>runner</span>
+                  <span>creative</span>
+                </span>
+              </span>
+            </p>
+            <p class="about-role-summary">I am a creative, software engineer, baker, and runner.</p>
+          </div>
           <dl class="about-study">
             <div><dt>University</dt><dd>Carnegie Mellon University</dd></div>
             <div><dt>Major</dt><dd>Information Systems</dd></div>
@@ -76,5 +91,6 @@
   </main>
   <script src="scripts/intro.js"></script>
   <script src="scripts/folder.js"></script>
+  <script type="module" src="scripts/about-roles.mjs"></script>
 </body>
 </html>

@@ -5,7 +5,7 @@
   display: grid;
   place-items: center;
   padding: clamp(3rem, 8vw, 7rem) clamp(1.25rem, 6vw, 5rem);
-  background: var(--paper) url("../assets/paper-grain.png");
+  background: var(--paper);
   color: var(--coffee);
   font: 400 1rem/1.5 "DM Sans", system-ui, sans-serif;
 }
@@ -20,12 +20,63 @@
 
 .about-copy h2 {
   margin: 0;
-  font: 800 clamp(4.5rem, 13vw, 11rem)/.78 "Barlow Condensed", "Arial Narrow", sans-serif;
+  font: 800 clamp(2.9rem, 6.3vw, 6rem)/.94 "Barlow Condensed", "Arial Narrow", sans-serif;
   letter-spacing: -.035em;
   text-transform: uppercase;
 }
 
-.about-copy p { margin: 1.5rem 0 1rem; font-size: clamp(1.05rem, 2.3vw, 1.35rem); }
+.about-role {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .3rem .45rem;
+  margin: 1rem 0 1.2rem;
+}
+
+.about-role p { margin: 0; font-size: clamp(1.05rem, 2.5vw, 1.5rem); }
+.about-role-motion {
+  order: -1;
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 .35em;
+  line-height: 1.4;
+}
+
+.about-role-window {
+  display: inline-block;
+  overflow: hidden;
+  height: 1.4em;
+  vertical-align: bottom;
+}
+
+.about-role-track {
+  display: grid;
+  color: var(--indigo);
+  font-weight: 700;
+  animation: about-role-roll 10s ease-in-out infinite;
+}
+
+.about-role-summary {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+@keyframes about-role-roll {
+  0%, 19% { transform: translateY(0); }
+  25%, 44% { transform: translateY(-20%); }
+  50%, 69% { transform: translateY(-40%); }
+  75%, 94% { transform: translateY(-60%); }
+  100% { transform: translateY(-80%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-role-motion { display: none; }
+  .about-role-summary { position: static; width: auto; height: auto; clip-path: none; }
+}
 
 .about-study { margin: 0; padding-top: .7rem; border-top: 1px solid currentColor; }
 .about-study div { display: grid; grid-template-columns: 5rem minmax(0, 1fr); gap: .5rem; }
@@ -68,6 +119,20 @@
 
 @media (max-width: 42rem) {
   .about-layout { grid-template-columns: 1fr; }
-  .about-copy h2 br { display: none; }
   .about-copy h2 { line-height: .9; }
 }
+
+.about-role-react:not([data-ready]),
+.about-role-react[data-ready] + .about-role-window {
+  display: none;
+}
+
+.about-role-react {
+  height: 1.4em;
+  overflow: hidden;
+  color: var(--indigo);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.about-role-react .text-rotate { flex-wrap: nowrap; }
