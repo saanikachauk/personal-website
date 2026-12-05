@@ -18,12 +18,31 @@
       <a href="contact.html">Contact Me</a>
     </nav>
   </header>
-  <main class="projects">
-    <h1>Projects</h1>
-    <div class="project-note">
-      <a href="https://github.com/saanikachauk?tab=repositories">Browse my GitHub projects</a>
+  <main class="work-page">
+    <div class="work-heading">
+      <h1>Projects.</h1>
+      <nav aria-label="Project categories">
+        <a href="#technical">Technical</a>
+        <a href="#design">Design</a>
+        <a href="#personal">Personal</a>
+      </nav>
     </div>
-    <a href="index.html#portfolio-folder">Back to the folder</a>
+    <section id="technical" class="work-feature" aria-labelledby="technical-title">
+      <div class="work-cover" aria-hidden="true">Happy Day<br>Dessert Factory</div>
+      <div>
+        <h2 id="technical-title">Happy Day Dessert Factory</h2>
+        <p>A multipage dessert shop site built for my first web development course.</p>
+        <div class="work-links">
+          <a href="https://saanikachauk.github.io/intro-web-dev-project/">Live site</a>
+          <a href="https://github.com/saanikachauk/intro-web-dev-project">Source code</a>
+        </div>
+      </div>
+    </section>
+    <div class="work-index">
+      <section id="design"><h2>Design</h2><p>Selected design coursework</p></section>
+      <section id="personal"><h2>Personal</h2><p>YouTube and ProdHacks</p></section>
+    </div>
+    <a class="work-back" href="index.html#portfolio-folder">Back to the folder</a>
   </main>
 </body>
 </html>
