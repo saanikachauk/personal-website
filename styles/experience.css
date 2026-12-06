@@ -1,0 +1,58 @@
+.experience-page {
+  background: var(--paper);
+  color: var(--coffee);
+}
+
+.experience-page .work-heading { padding-bottom: clamp(2rem, 4vw, 3.25rem); }
+
+.experience-page .work-heading h1 { font-size: clamp(3.4rem, 12vw, 10rem); }
+
+.experience-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  border-bottom: 1px solid currentColor;
+}
+
+.experience-tabs a {
+  padding: .55rem clamp(.65rem, 2vw, 1.1rem);
+  color: inherit;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.experience-tabs a[aria-selected="true"] {
+  background: var(--blue);
+  color: var(--indigo);
+}
+
+.experience-tabs a:hover { text-decoration: underline; }
+.experience-page a:focus-visible { outline: 2px solid var(--indigo); outline-offset: 3px; }
+
+.experience-panel {
+  max-width: 65rem;
+  padding-block: clamp(1.5rem, 4vw, 3rem);
+}
+
+.experience-page .experience-panel h2 {
+  margin-bottom: 1.25rem;
+  font: 800 clamp(2.5rem, 7vw, 5rem)/.9 "Barlow Condensed", "Arial Narrow", sans-serif;
+}
+
+.experience-role {
+  display: grid;
+  grid-template-columns: minmax(11rem, .75fr) minmax(0, 1.6fr);
+  gap: .85rem clamp(1.25rem, 5vw, 4rem);
+  padding: 1rem 0;
+  border-top: 1px solid rgb(47 30 5 / 30%);
+}
+
+.experience-role h3 { margin: 0 0 .35rem; font-size: 1.08rem; }
+.experience-role .experience-meta { margin: 0; font-size: .875rem; }
+.experience-role ul { margin: 0; padding-inline-start: 1.15rem; }
+.experience-role li + li { margin-top: .6rem; }
+.experience-page .experience-back { color: var(--indigo); font-size: .875rem; }
+
+@media (max-width: 42rem) {
+  .experience-role { grid-template-columns: 1fr; }
+}
