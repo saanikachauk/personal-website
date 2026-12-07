@@ -80,6 +80,7 @@
 
 .about-study { margin: 0; padding-top: .7rem; border-top: 1px solid currentColor; }
 .about-study p { margin: 0; font-size: 1rem; }
+.about-study p + p { margin-block-start: .85em; }
 
 .about-polaroid {
   position: relative;

@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="styles/base.css">
   <link rel="stylesheet" href="styles/header.css">
   <link rel="stylesheet" href="styles/projects.css">
+  <link rel="stylesheet" href="styles/education.css">
 </head>
 <body class="portfolio-page">
   <header class="portfolio-header">
@@ -18,31 +19,193 @@
       <a href="contact.html">Contact Me</a>
     </nav>
   </header>
-  <main class="work-page">
+  <main class="work-page projects-overview">
     <div class="work-heading">
       <h1>Projects.</h1>
-      <nav aria-label="Project categories">
-        <a href="#technical">Technical</a>
-        <a href="#design">Design</a>
-        <a href="#personal">Personal</a>
-      </nav>
     </div>
-    <section id="technical" class="work-feature" aria-labelledby="technical-title">
-      <div class="work-cover" aria-hidden="true">Happy Day<br>Dessert Factory</div>
-      <div>
-        <h2 id="technical-title">Happy Day Dessert Factory</h2>
-        <p>A multipage dessert shop site built for my first web development course.</p>
-        <div class="work-links">
-          <a href="https://saanikachauk.github.io/intro-web-dev-project/">Live site</a>
-          <a href="https://github.com/saanikachauk/intro-web-dev-project">Source code</a>
+    <nav class="project-tabs" data-section-tabs aria-label="Project categories">
+      <a id="tab-technical" href="#technical">Technical</a>
+      <a id="tab-design" href="#design">Design</a>
+      <a id="tab-business" href="#business">Business</a>
+      <a id="tab-personal" href="#personal">Personal</a>
+    </nav>
+    <section id="technical" class="technical-projects" aria-labelledby="technical-title">
+      <h2 class="project-section-title" id="technical-title">Technical</h2>
+
+      <article class="work-feature">
+        <h3>Applied ML Model Tuning</h3>
+        <div>
+          <p>I learned how to improve and evaluate a support vector machine using a dataset derived from the Coimbra Breast Cancer dataset. I analyzed false positives, tested whether combining two features improved predictions, and used cross-validation in Weka to tune the SVM kernel exponent.</p>
+          <div class="work-links">
+            <a href="reports/applied-ml-model-tuning.pdf">Full report (PDF)</a>
+            <a href="reports/applied-ml-literature-review.pdf">Literature review (PDF)</a>
+          </div>
         </div>
+      </article>
+
+      <article class="work-feature">
+        <h3>Happy Day Dessert Factory</h3>
+        <div>
+          <p>I redesigned the website for a local dessert shop, building a multipage site where visitors can explore the menu and find contact information. It was my first web development course project and helped me build frontend fundamentals while learning React.</p>
+          <div class="work-links">
+            <a href="https://saanikachauk.github.io/intro-web-dev-project/">Live site</a>
+            <a href="https://github.com/saanikachauk/intro-web-dev-project">Source code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-feature">
+        <h3>Gotham City Police Department</h3>
+        <div>
+          <p>I designed and built a Ruby on Rails application backed by a SQL database to track records for a fictional police department. The project taught me how Rails models, views, and controllers work together to organize data and drive the interface.</p>
+          <p class="work-status">Source code and demo coming later.</p>
+        </div>
+      </article>
+
+      <article class="work-feature">
+        <h3>AI Skincare Analyzer</h3>
+        <div>
+          <p class="work-status">In progress</p>
+          <p>I’m building an AI-powered chatbot for discussing skin concerns and getting skincare routine suggestions. I’m also planning an in-app face scanner that would offer real-time observations and help users personalize their routine.</p>
+        </div>
+      </article>
+    </section>
+    <section id="design" class="design-projects" aria-labelledby="design-title">
+      <h2 class="project-section-title" id="design-title">Design</h2>
+      <div class="design-grid">
+        <article class="design-project">
+          <div class="design-artwork"><a href="reports/i-am-wild-poster.pdf"><img src="assets/design/i-am-wild-poster.png" alt="View the I Am Wild poster PDF, with block lettering on a green field" width="965" height="1250" loading="lazy" decoding="async"></a></div>
+          <h3>I Am Wild · Typographic Poster</h3>
+          <p>I designed a text-only poster for a Charley Harper exhibition at the Children’s Museum of Pittsburgh. After visiting the exhibit, I drew angular letters inspired by Harper’s geometric wildlife art and used scale, spacing, and contrasting greens to guide readers from the title to the event details.</p>
+          <div class="work-links">
+            <a href="reports/i-am-wild-poster.pdf">Full poster (PDF)</a>
+            <a href="https://medium.com/@sschauk/project-1-exploration-74621f3a4e98">Design process</a>
+          </div>
+        </article>
+        <article class="design-project">
+          <div class="design-artwork"><a href="assets/design/city-harvest-newsletter.png"><img src="assets/design/city-harvest-newsletter.png" alt="Open the full City Harvest newsletter design, featuring a New York City Marathon story" width="588" height="1572" loading="lazy" decoding="async"></a></div>
+          <h3>City Harvest · Digital Newsletter</h3>
+          <p>I designed mobile and desktop editions of a newsletter concept for City Harvest. I worked within its existing visual identity, using the NYC Marathon food rescue story as the lead and refining typography, image contrast, and calls to action so readers could quickly find ways to donate or volunteer.</p>
+          <div class="work-links">
+            <a href="assets/design/city-harvest-newsletter.png">Full newsletter image</a>
+            <a href="https://medium.com/@sschauk/project-3-digital-new-a3f2eaee5329">Design process</a>
+          </div>
+        </article>
+        <article class="design-project design-project--editorial">
+          <div class="editorial-reader" role="group" aria-labelledby="editorial-title" hidden>
+            <div class="editorial-book" data-position="cover">
+              <div class="editorial-pages">
+                <div class="editorial-leaf">
+                  <img class="editorial-front" src="assets/design/editorial-cover.png" alt="Page 1: Blue cover with angled headlines and paperclips" width="952" height="1250" loading="lazy" decoding="async">
+                  <img class="editorial-reverse" src="assets/design/editorial-interior.png" alt="Page 2: Article opening and three-column layout" width="952" height="1250" loading="lazy" decoding="async">
+                </div>
+                <div class="editorial-leaf">
+                  <img class="editorial-front" src="assets/design/editorial-page-3.jpg" alt="Editorial page 3" width="952" height="1250" loading="lazy" decoding="async">
+                  <img class="editorial-reverse" src="assets/design/editorial-page-4.jpg" alt="Editorial page 4" width="952" height="1250" loading="lazy" decoding="async">
+                </div>
+                <div class="editorial-leaf">
+                  <img class="editorial-front" src="assets/design/editorial-page-5.jpg" alt="Editorial page 5" width="952" height="1250" loading="lazy" decoding="async">
+                  <img class="editorial-reverse" src="assets/design/editorial-page-6.jpg" alt="Editorial page 6" width="952" height="1250" loading="lazy" decoding="async">
+                </div>
+                <div class="editorial-leaf">
+                  <img class="editorial-front" src="assets/design/editorial-page-7.jpg" alt="Editorial page 7" width="952" height="1250" loading="lazy" decoding="async">
+                  <img class="editorial-reverse" src="assets/design/editorial-page-8.jpg" alt="Page 8: Back cover" width="952" height="1250" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </div>
+            <div class="editorial-reader-controls">
+              <button type="button" data-turn="-1">Previous</button>
+              <span class="editorial-page-status" role="status">Cover · 1 of 8</span>
+              <button type="button" data-turn="1">Next</button>
+            </div>
+          </div>
+          <h3 id="editorial-title">Figma Blog · Complex Editorial System</h3>
+          <p>I turned a Figma article about changing roles in product development into an eight-page magazine layout inspired by <em>Fast Company</em>. In Adobe InDesign, I used a column grid to organize the long-form text and experimented with angled type, illustrations, and callouts. I refined the spacing and type hierarchy to make dense pages easier to read.</p>
+          <div class="work-links">
+            <a href="reports/complex-editorial-system.pdf">Full magazine (PDF)</a>
+            <a href="https://medium.com/@sschauk/project-4-complex-editorial-system-ffd6bb90a96d">Design process</a>
+          </div>
+        </article>
+        <article class="design-project design-project--in-progress">
+          <h3>Home Café Branding</h3>
+          <p class="work-status">In progress</p>
+          <p>I’m developing a visual identity for the home café I regularly host with friends. I’m exploring a cohesive look and a set of stickers to carry it across each gathering.</p>
+        </article>
       </div>
     </section>
-    <div class="work-index">
-      <section id="design"><h2>Design</h2><p>Selected design coursework</p></section>
-      <section id="personal"><h2>Personal</h2><p>YouTube and ProdHacks</p></section>
-    </div>
+    <section id="business" class="project-collection" aria-labelledby="business-title">
+      <h2 class="project-section-title" id="business-title">Business</h2>
+      <article class="work-feature">
+        <h3>BrandWorth LLC · Brand Valuation Scorer</h3>
+        <p>As project manager on a CMU consulting team, I helped a local startup move its brand valuation workflow from spreadsheets into Airtable. We used built-in forms to collect client input and automations to standardize responses and calculate brand strength scores and valuations. We documented the workflow so the team could maintain it.</p>
+      </article>
+      <article class="work-feature">
+        <div>
+          <h3>Substack · Platform Enhancement</h3>
+          <p>I analyzed how Substack serves readers and independent writers, then identified two areas for improvement: discovering niche publications and keeping readers engaged. I proposed better tagging and filters, personalized recommendations, referral rewards, and a shareable reading recap, connecting each idea to reader growth and retention.</p>
+          <a href="reports/substack-platform-analysis.pdf" target="_blank" rel="noopener">Full presentation (PDF)</a>
+        </div>
+        <div class="project-carousel" data-project-carousel="substack-slides" role="group" aria-label="Substack presentation slides">
+          <div class="project-carousel-frame">
+              <a href="reports/substack-platform-analysis.pdf#page=1" target="_blank" rel="noopener" aria-label="Open slide 1 in the PDF: Substack: A platform analysis"><img src="assets/substack/slide-01.jpg" alt="Substack: A platform analysis" decoding="async"></a>
+              <a href="reports/substack-platform-analysis.pdf#page=2" target="_blank" rel="noopener" aria-label="Open slide 2 in the PDF: Table of contents" hidden><img src="assets/substack/slide-02.jpg" alt="Table of contents" loading="lazy" decoding="async"></a>
+              <a href="reports/substack-platform-analysis.pdf#page=3" target="_blank" rel="noopener" aria-label="Open slide 3 in the PDF: Substack overview" hidden><img src="assets/substack/slide-03.jpg" alt="Substack overview" loading="lazy" decoding="async"></a>
+              <a href="reports/substack-platform-analysis.pdf#page=4" target="_blank" rel="noopener" aria-label="Open slide 4 in the PDF: Key features" hidden><img src="assets/substack/slide-04.jpg" alt="Key features" loading="lazy" decoding="async"></a>
+              <a href="reports/substack-platform-analysis.pdf#page=5" target="_blank" rel="noopener" aria-label="Open slide 5 in the PDF: Problems Substack addresses" hidden><img src="assets/substack/slide-05.jpg" alt="Problems Substack addresses" loading="lazy" decoding="async"></a>
+              <a href="reports/substack-platform-analysis.pdf#page=6" target="_blank" rel="noopener" aria-label="Open slide 6 in the PDF: Value proposition for readers and writers" hidden><img src="assets/substack/slide-06.jpg" alt="Value proposition for readers and writers" loading="lazy" decoding="async"></a>
+              <a href="reports/substack-platform-analysis.pdf#page=7" target="_blank" rel="noopener" aria-label="Open slide 7 in the PDF: Search and matching" hidden><img src="assets/substack/slide-07.jpg" alt="Search and matching" loading="lazy" decoding="async"></a>
+              <a href="reports/substack-platform-analysis.pdf#page=8" target="_blank" rel="noopener" aria-label="Open slide 8 in the PDF: Enhanced tagging and filtering" hidden><img src="assets/substack/slide-08.jpg" alt="Enhanced tagging and filtering" loading="lazy" decoding="async"></a>
+              <a href="reports/substack-platform-analysis.pdf#page=9" target="_blank" rel="noopener" aria-label="Open slide 9 in the PDF: Visibility for smaller creators" hidden><img src="assets/substack/slide-09.jpg" alt="Visibility for smaller creators" loading="lazy" decoding="async"></a>
+              <a href="reports/substack-platform-analysis.pdf#page=10" target="_blank" rel="noopener" aria-label="Open slide 10 in the PDF: Personalized recommendations and communities" hidden><img src="assets/substack/slide-10.jpg" alt="Personalized recommendations and communities" loading="lazy" decoding="async"></a>
+              <a href="reports/substack-platform-analysis.pdf#page=11" target="_blank" rel="noopener" aria-label="Open slide 11 in the PDF: Reader acquisition and retention" hidden><img src="assets/substack/slide-11.jpg" alt="Reader acquisition and retention" loading="lazy" decoding="async"></a>
+              <a href="reports/substack-platform-analysis.pdf#page=12" target="_blank" rel="noopener" aria-label="Open slide 12 in the PDF: Personalized category tabs" hidden><img src="assets/substack/slide-12.jpg" alt="Personalized category tabs" loading="lazy" decoding="async"></a>
+              <a href="reports/substack-platform-analysis.pdf#page=13" target="_blank" rel="noopener" aria-label="Open slide 13 in the PDF: Rewards and referrals" hidden><img src="assets/substack/slide-13.jpg" alt="Rewards and referrals" loading="lazy" decoding="async"></a>
+              <a href="reports/substack-platform-analysis.pdf#page=14" target="_blank" rel="noopener" aria-label="Open slide 14 in the PDF: Reading Wrapped" hidden><img src="assets/substack/slide-14.jpg" alt="Reading Wrapped" loading="lazy" decoding="async"></a>
+              <a href="reports/substack-platform-analysis.pdf#page=15" target="_blank" rel="noopener" aria-label="Open slide 15 in the PDF: Why invest" hidden><img src="assets/substack/slide-15.jpg" alt="Why invest" loading="lazy" decoding="async"></a>
+              <a href="reports/substack-platform-analysis.pdf#page=16" target="_blank" rel="noopener" aria-label="Open slide 16 in the PDF: Closing slide" hidden><img src="assets/substack/slide-16.jpg" alt="Closing slide" loading="lazy" decoding="async"></a>
+              <a href="reports/substack-platform-analysis.pdf#page=17" target="_blank" rel="noopener" aria-label="Open slide 17 in the PDF: Monetization strategy" hidden><img src="assets/substack/slide-17.jpg" alt="Monetization strategy" loading="lazy" decoding="async"></a>
+          </div>
+            <div class="project-carousel-controls" hidden>
+              <button type="button" data-step="-1">Previous</button>
+              <span data-slide-count aria-live="off"></span>
+              <button type="button" data-step="1">Next</button>
+              <button type="button" data-playback>Pause</button>
+            </div>
+        </div>
+      </article>
+    </section>
+    <section id="personal" class="project-collection" aria-labelledby="personal-title">
+      <h2 class="project-section-title" id="personal-title">Personal</h2>
+      <article class="work-feature">
+        <div>
+          <h3>Chai with Chauk</h3>
+          <p>I created a YouTube channel to help high school students explore different medical careers and get a better sense of what those paths can look like.</p>
+        </div>
+        <div class="work-links"><a href="https://www.youtube.com/@chaiwithchauk9148">Watch Chai with Chauk</a></div>
+      </article>
+      <article class="work-feature">
+        <div>
+          <h3>Bullet Journaling</h3>
+          <p>I started bullet journaling as a creative way to organize my life and practice design and layout fundamentals on a small scale!</p>
+          <p class="project-status">Journal photos coming soon.</p>
+          <a href="https://www.instagram.com/saanikas_art/">Art on Instagram · @saanikas_art</a>
+        </div>
+        <div class="education-gallery" data-education-motion role="group" aria-label="Bullet journal gallery">
+          <div class="education-motion-track">
+            <div class="education-motion-group">
+              <div class="education-placeholder">Journal photo 1</div>
+              <div class="education-placeholder">Journal photo 2</div>
+              <div class="education-placeholder">Journal photo 3</div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
     <a class="work-back" href="index.html#portfolio-folder">Back to the folder</a>
   </main>
+  <script src="scripts/section-tabs.js" defer></script>
+  <script src="scripts/editorial-reader.js" defer></script>
+  <script src="scripts/project-carousel.js" defer></script>
+  <script src="scripts/education.js" defer></script>
 </body>
 </html>
