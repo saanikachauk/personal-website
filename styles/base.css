@@ -19,3 +19,14 @@
 
 * { box-sizing: border-box; }
 body { margin: 0; }
+
+@media (any-pointer: fine) {
+  :root {
+    --tomato-cursor: url("../assets/tomato-cursor.png") 5 7;
+    cursor: var(--tomato-cursor), auto;
+  }
+
+  a, button:not(:disabled), summary {
+    cursor: var(--tomato-cursor), pointer;
+  }
+}
