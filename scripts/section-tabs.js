@@ -1,4 +1,4 @@
-const tablist = document.querySelector(".experience-tabs");
+const tablist = document.querySelector("[data-section-tabs]");
 const tabs = [...tablist.querySelectorAll("a")];
 const panels = tabs.map((tab) => document.getElementById(tab.hash.slice(1)));
 
@@ -21,7 +21,8 @@ function selectTab(index) {
 }
 
 function selectFromHash() {
-  selectTab(Math.max(0, tabs.findIndex((tab) => tab.hash === window.location.hash)));
+  const target = document.getElementById(window.location.hash.slice(1));
+  selectTab(Math.max(0, panels.findIndex((panel) => target && panel.contains(target))));
 }
 
 function activate(index) {

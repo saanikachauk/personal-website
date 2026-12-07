@@ -19,10 +19,16 @@
       <a href="contact.html">Contact Me</a>
     </nav>
   </header>
-  <main class="work-page">
+  <main class="work-page projects-overview">
     <div class="work-heading">
       <h1>Projects.</h1>
     </div>
+    <nav class="project-tabs" data-section-tabs aria-label="Project categories">
+      <a id="tab-technical" href="#technical">Technical</a>
+      <a id="tab-design" href="#design">Design</a>
+      <a id="tab-business" href="#business">Business</a>
+      <a id="tab-personal" href="#personal">Personal</a>
+    </nav>
     <section id="technical" class="technical-projects" aria-labelledby="technical-title">
       <h2 class="project-section-title" id="technical-title">Technical</h2>
 
@@ -197,6 +203,7 @@
     </section>
     <a class="work-back" href="index.html#portfolio-folder">Back to the folder</a>
   </main>
+  <script src="scripts/section-tabs.js" defer></script>
   <script src="scripts/editorial-reader.js" defer></script>
   <script src="scripts/project-carousel.js" defer></script>
   <script src="scripts/education.js" defer></script>
