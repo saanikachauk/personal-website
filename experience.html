@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="styles/base.css">
   <link rel="stylesheet" href="styles/header.css">
   <link rel="stylesheet" href="styles/projects.css">
+  <link rel="stylesheet" href="styles/experience.css">
 </head>
 <body class="portfolio-page">
   <header class="portfolio-header">
@@ -15,16 +16,91 @@
       <a href="projects.html">Projects</a>
       <a href="experience.html" aria-current="page">Experience</a>
       <a href="education.html">Education</a>
-      <a href="contact.html">Contact info</a>
+      <a href="contact.html">Contact Me</a>
     </nav>
   </header>
-  <main class="projects">
-    <h1>Experience</h1>
-    <div class="experience-note">
-      <img src="assets/paper-stars.jpg" alt="" width="499" height="501">
-      <p>Coming soon.</p>
+  <main class="work-page experience-page">
+    <div class="work-heading">
+      <h1>Experience.</h1>
     </div>
-    <a href="index.html#portfolio-folder">Back to the folder</a>
+    <nav class="experience-tabs" aria-label="Employers">
+      <a id="tab-tabs" href="#tabs">Tabs</a>
+      <a id="tab-coinbase" href="#coinbase">Coinbase</a>
+      <a id="tab-covestro" href="#covestro">Covestro</a>
+      <a id="tab-bayer" href="#bayer">Bayer</a>
+    </nav>
+
+    <section class="experience-panel" id="tabs" aria-labelledby="tabs-title">
+      <h2 id="tabs-title">Tabs</h2>
+      <article class="experience-role">
+        <div>
+          <h3>Software Engineer</h3>
+          <p class="experience-meta">Aug 2026 – Dec 2026<br>New York City, NY</p>
+        </div>
+        <ul>
+          <li>Built eight SQL monitors and resolved historical data inconsistencies, reducing revenue data invariant violations by 70% across 250+ merchants.</li>
+          <li>Built a contract-level journal entries interface and a Datadog dashboard for production bottlenecks. Optimized Prisma-generated SQL to cut API latency from 120 seconds to 5 seconds.</li>
+          <li>Built book-close audit logging across the database, write paths, and React and TypeScript interfaces, eliminating 5–7 weekly bug reports and saving 10+ engineering hours per week.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="experience-panel" id="coinbase" aria-labelledby="coinbase-title">
+      <h2 id="coinbase-title">Coinbase</h2>
+      <article class="experience-role">
+        <div>
+          <h3>Software Engineer</h3>
+          <p class="experience-meta">Jan 2026 – May 2026<br>San Francisco, CA</p>
+        </div>
+        <ul>
+          <li>Built and evaluated a multi-agent pipeline to automate GraphQL federation planning, schema validation, batched execution, and Relay parity testing. Decomposition went from two months to three weeks.</li>
+          <li>Redesigned nullable viewer schemas across 10+ subgraphs to stop null errors from reaching customers and reduce incidents on a Tier-0 service by 20%.</li>
+          <li>Joined the GraphQL monolith’s monthly on-call rotation within two months and led cross-functional responses to high-severity incidents.</li>
+        </ul>
+      </article>
+      <article class="experience-role">
+        <div>
+          <h3>Software Engineering Intern</h3>
+          <p class="experience-meta">May 2025 – Aug 2025<br>San Francisco, CA</p>
+        </div>
+        <ul>
+          <li>Built a Go tool that used Coinbase’s GPT gRPC API to interpret Terraform plans, reducing the team’s manual analysis and support workload by 40%.</li>
+          <li>Cut Terraform log review time by 20% and reduced risky pull request approvals by 15%.</li>
+          <li>Validated the tool with WireMock integration tests, load testing, and usability trials with 10+ developers.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="experience-panel" id="covestro" aria-labelledby="covestro-title">
+      <h2 id="covestro-title">Covestro</h2>
+      <article class="experience-role">
+        <div>
+          <h3>Software Engineering Intern</h3>
+          <p class="experience-meta">May 2024 – Nov 2024<br>Pittsburgh, PA</p>
+        </div>
+        <ul>
+          <li>Built a Vue.js, Quasar, and GraphQL dashboard that let CRM admins update resource data in real time, increasing admin productivity by 15%.</li>
+          <li>Wrote the dashboard’s software requirements document, defining UI behavior and prioritizing product requirements.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="experience-panel" id="bayer" aria-labelledby="bayer-title">
+      <h2 id="bayer-title">Bayer</h2>
+      <article class="experience-role">
+        <div>
+          <h3>Software Engineering Intern</h3>
+          <p class="experience-meta">May 2023 – Aug 2023<br>Pittsburgh, PA</p>
+        </div>
+        <ul>
+          <li>Trained a supervised Keyence vision model to detect laser weld defects, increasing weld accuracy by 10%.</li>
+          <li>Curated 2,000+ defect images across nine welding configurations for model training.</li>
+        </ul>
+      </article>
+    </section>
+
+    <a class="experience-back" href="index.html#portfolio-folder">Back to the folder</a>
   </main>
+  <script src="scripts/experience.js" defer></script>
 </body>
 </html>
