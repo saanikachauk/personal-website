@@ -1,0 +1,15 @@
+.projects {
+  position: relative;
+  display: grid;
+  min-height: 62svh;
+  align-content: center;
+  justify-items: center;
+  gap: 1rem;
+  padding: 4rem 1.5rem;
+  color: var(--indigo);
+  background: var(--blue);
+  text-align: center;
+}
+
+.projects h2 { margin: 0; font-size: clamp(1.6rem, 5vw, 2.5rem); }
+.projects a { color: inherit; text-underline-offset: .22em; }
