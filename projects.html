@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="styles/base.css">
   <link rel="stylesheet" href="styles/header.css">
   <link rel="stylesheet" href="styles/projects.css">
+  <link rel="stylesheet" href="styles/education.css">
 </head>
 <body class="portfolio-page">
   <header class="portfolio-header">
@@ -21,27 +22,48 @@
   <main class="work-page">
     <div class="work-heading">
       <h1>Projects.</h1>
-      <nav aria-label="Project categories">
-        <a href="#technical">Technical</a>
-        <a href="#design">Design</a>
-        <a href="#personal">Personal</a>
-      </nav>
     </div>
-    <section id="technical" class="work-feature" aria-labelledby="technical-title">
-      <div class="work-cover" aria-hidden="true">Happy Day<br>Dessert Factory</div>
-      <div>
-        <h2 id="technical-title">Happy Day Dessert Factory</h2>
-        <p>A multipage dessert shop site built for my first web development course.</p>
-        <div class="work-links">
-          <a href="https://saanikachauk.github.io/intro-web-dev-project/">Live site</a>
-          <a href="https://github.com/saanikachauk/intro-web-dev-project">Source code</a>
+    <section id="technical" class="technical-projects" aria-labelledby="technical-title">
+      <h2 class="project-section-title" id="technical-title">Technical</h2>
+
+      <article class="work-feature">
+        <h3>Applied ML Model Tuning</h3>
+        <div>
+          <p>I learned how to improve and evaluate a support vector machine using a dataset derived from the Coimbra Breast Cancer dataset. I analyzed false positives, tested whether combining two features improved predictions, and used cross-validation in Weka to tune the SVM kernel exponent.</p>
+          <div class="work-links">
+            <a href="reports/applied-ml-model-tuning.pdf">Full report (PDF)</a>
+            <a href="reports/applied-ml-literature-review.pdf">Literature review (PDF)</a>
+          </div>
         </div>
-      </div>
+      </article>
+
+      <article class="work-feature">
+        <h3>Happy Day Dessert Factory</h3>
+        <div>
+          <p>I redesigned the website for a local dessert shop, building a multipage site where visitors can explore the menu and find contact information. It was my first web development course project and helped me build frontend fundamentals while learning React.</p>
+          <div class="work-links">
+            <a href="https://saanikachauk.github.io/intro-web-dev-project/">Live site</a>
+            <a href="https://github.com/saanikachauk/intro-web-dev-project">Source code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-feature">
+        <h3>Gotham City Police Department</h3>
+        <div>
+          <p>I designed and built a Ruby on Rails application backed by a SQL database to track records for a fictional police department. The project taught me how Rails models, views, and controllers work together to organize data and drive the interface.</p>
+          <p class="work-status">Source code and demo coming later.</p>
+        </div>
+      </article>
+
+      <article class="work-feature">
+        <h3>AI Skincare Analyzer</h3>
+        <div>
+          <p class="work-status">In progress</p>
+          <p>I’m building an AI-powered chatbot for discussing skin concerns and getting skincare routine suggestions. I’m also planning an in-app face scanner that would offer real-time observations and help users personalize their routine.</p>
+        </div>
+      </article>
     </section>
-    <div class="work-index">
-      <section id="design"><h2>Design</h2><p>Selected design coursework</p></section>
-      <section id="personal"><h2>Personal</h2><p>YouTube and ProdHacks</p></section>
-    </div>
     <a class="work-back" href="index.html#portfolio-folder">Back to the folder</a>
   </main>
 </body>

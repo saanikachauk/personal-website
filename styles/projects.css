@@ -98,18 +98,19 @@
 .work-page h2 { margin: 0 0 .35rem; font-size: clamp(1.2rem, 3vw, 1.8rem); }
 .work-page p { margin: 0 0 .7rem; }
 
-.work-cover {
-  display: grid;
-  place-content: center;
-  min-height: 13rem;
-  padding: 1.5rem;
-  background: #edc2b0;
-  color: #42261c;
-  text-align: center;
-  font: 800 clamp(2.5rem, 6vw, 5rem)/.85 "Barlow Condensed", "Arial Narrow", sans-serif;
-  text-transform: uppercase;
+.technical-projects > h2 { margin-bottom: .8rem; }
+.technical-projects .work-feature {
+  grid-template-columns: minmax(0, .75fr) minmax(0, 1.35fr);
+  align-items: start;
 }
 
+.technical-projects h3 {
+  margin: 0;
+  font-size: clamp(1.25rem, 3vw, 2rem);
+  line-height: 1.15;
+}
+.technical-projects .work-status { color: var(--blue); font-size: .88rem; }
+
 @media (max-width: 40rem) {
-  .work-feature { grid-template-columns: 1fr; }
+  .technical-projects .work-feature { grid-template-columns: 1fr; gap: .7rem; }
 }
