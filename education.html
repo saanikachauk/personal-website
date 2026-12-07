@@ -6,7 +6,7 @@
   <title>Education | Saanika Chauk</title>
   <link rel="stylesheet" href="styles/base.css">
   <link rel="stylesheet" href="styles/header.css">
-  <link rel="stylesheet" href="styles/projects.css">
+  <link rel="stylesheet" href="styles/education.css">
 </head>
 <body class="portfolio-page">
   <header class="portfolio-header">
@@ -18,10 +18,111 @@
       <a href="contact.html">Contact Me</a>
     </nav>
   </header>
-  <main class="projects">
-    <h1>Education</h1>
-    <p>Coming soon.</p>
-    <a href="index.html#portfolio-folder">Back to the folder</a>
+  <main class="education-page">
+    <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" class="education-icon-defs">
+      <symbol id="education-github" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.22.82 1.22.82.71 1.22 1.87.87 2.32.66.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.22 2.2.82a7.67 7.67 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.66 3.95.29.25.55.73.55 1.48v2.33c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></symbol>
+    </svg>
+    <section class="education-hero" aria-labelledby="education-title">
+      <img class="education-campus" src="assets/cmu-campus.png" alt="Carnegie Mellon’s campus lawn viewed through a stone arch" width="500" height="333">
+      <div class="education-degree">
+        <h1 id="education-title">Education.</h1>
+        <h2>Carnegie Mellon University</h2>
+        <p>B.S. in Information Systems</p>
+        <p>Minors in Computer Science and Business Administration</p>
+        <p class="education-meta">Aug 2022 – Dec 2025 · Pittsburgh, PA · GPA 3.9/4.0</p>
+      </div>
+    </section>
+
+    <section class="education-academic" aria-labelledby="academic-title">
+      <h2 id="academic-title">Teaching &amp; research</h2>
+      <div class="education-academic-grid">
+        <article>
+          <h3>Head Teaching Assistant</h3>
+          <p class="education-meta">Database Design &amp; Development (67-262) · Aug 2024 – Dec 2025</p>
+          <ul class="education-bullets">
+            <li>Prepared &amp; taught weekly recitations for 18 students, leveraged Jupyter Notebook to teach SQL &amp; database design</li>
+            <li>Explained querying databases, relational DBMS design, MongoDB architecture, and other database concepts</li>
+          </ul>
+        </article>
+        <article>
+          <h3 class="education-linked-heading"><span>Research Assistant</span><span class="education-heading-links"><a class="education-icon-link" href="https://github.com/cmu-variability/FIT-zoom-sample" aria-label="FIT Zoom sample on GitHub" title="FIT Zoom sample on GitHub"><svg aria-hidden="true" viewBox="0 0 16 16" fill="currentColor"><use href="#education-github"></use></svg><span>FIT Zoom sample on GitHub</span></a> <a class="education-icon-link" href="https://github.com/cmu-variability/Fit" aria-label="FIT on GitHub" title="FIT on GitHub"><svg aria-hidden="true" viewBox="0 0 16 16" fill="currentColor"><use href="#education-github"></use></svg><span>FIT on GitHub</span></a></span></h3>
+          <p class="education-meta">CMU VariAbility Lab · Jan – Dec 2023</p>
+          <ul class="education-bullets">
+            <li>Conducted exploratory user research on 20+ interviews to analyze interaction patterns between autistic and non-autistic individuals, enabling team to develop ML model for detecting &amp; interpreting variations in nonverbal actions</li>
+            <li>Developed JavaScript-based video communication interface with ML model to provide live feedback about different meanings of nonverbal actions, increasing comfort levels in conversation between the two groups by 30%</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="education-community" aria-labelledby="community-title">
+      <h2 id="community-title">Campus life</h2>
+      <article class="education-activity">
+        <div>
+          <h3>Business Technology Group</h3>
+          <p class="education-meta">President · Jan 2024 – Dec 2025</p>
+          <ul class="education-bullets">
+            <li>Spearheaded inaugural Product Management focused Hackathon (BTG ProdHacks) for 60 participants, secured sponsorship and mentorship from Google, Duolingo, and Microsoft (<a href="https://www.linkedin.com/posts/microsoft_bridging-innovation-and-product-management-activity-7191058766052655104-vrHz">Bridging innovation and product management</a>)</li>
+            <li>Coordinated monthly recruiting events with companies (ex: Bloomberg) and networking events with other CMU clubs</li>
+            <li>Led weekly board meetings, established club objectives, executed administrative tasks and external communications</li>
+          </ul>
+        </div>
+        <div class="education-gallery" data-education-motion role="group" aria-label="BTG photo gallery placeholders">
+          <div class="education-motion-track">
+            <div class="education-motion-group">
+              <div class="education-placeholder">Photo placeholder 1</div>
+              <div class="education-placeholder">Photo placeholder 2</div>
+              <div class="education-placeholder">Photo placeholder 3</div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="education-activity">
+        <div>
+          <h3>Tri Delta</h3>
+          <p class="education-meta">Director of New Member Selection · Aug 2022 – Present</p>
+          <ul class="education-bullets">
+            <li>Directed the planning and execution of sorority recruitment events, resulting in 200% increase in attendance</li>
+            <li>Collaborated with executive team members to coordinate &amp; implement strategies to accomplish organizational goals</li>
+          </ul>
+        </div>
+        <div class="education-gallery" data-education-motion role="group" aria-label="Tri Delta photo gallery placeholders">
+          <div class="education-motion-track">
+            <div class="education-motion-group">
+              <div class="education-placeholder">Photo placeholder 1</div>
+              <div class="education-placeholder">Photo placeholder 2</div>
+              <div class="education-placeholder">Photo placeholder 3</div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="education-dance">
+        <h3 class="education-linked-heading"><span>Project IGNITE at CMU</span><span class="education-heading-links"><a class="education-icon-link" href="https://github.com/saanikachauk/Website" aria-label="Project IGNITE website source on GitHub" title="Project IGNITE website source on GitHub"><svg aria-hidden="true" viewBox="0 0 16 16" fill="currentColor"><use href="#education-github"></use></svg><span>See GitHub page</span></a> <a class="education-site-link" href="https://saanikachauk.github.io/Website/index.html">Live site</a></span></h3>
+        <p class="education-meta">Team Mentor · Dec 2019 – Jun 2024</p>
+        <ul class="education-bullets">
+          <li>Mentored 10 students weekly on developing MVP, crafting project timelines, &amp; aligning tasks with strengths/interests</li>
+          <li>Designed drone equipped with thermal sensors &amp; camera, which is enhanced with ML to detect earthquake survivors</li>
+          <li>Programmed moisture, pH, &amp; light sensors with C++ for houseplants, created sensor-linked web database with HTML</li>
+        </ul>
+      </article>
+      <article class="education-dance">
+        <h3>CMU KPDC</h3>
+        <div class="education-songs" data-education-motion role="group" aria-label="CMU KPDC performance songs">
+          <div class="education-motion-track">
+            <ul class="education-motion-group">
+              <li><a href="https://www.youtube.com/watch?v=rNXhMKsy1Ng">Dynamite</a><span aria-hidden="true">✦</span></li>
+              <li><a href="https://www.youtube.com/watch?v=-Lx1cZHBibk">SWEAT</a><span aria-hidden="true">✦</span></li>
+              <li><a href="https://www.youtube.com/watch?v=XsHHdPm4FIA">Like That</a><span aria-hidden="true">✦</span></li>
+              <li><a href="https://www.youtube.com/watch?v=L1Sn7TyZAoA">Heart Shaker</a><span aria-hidden="true">✦</span></li>
+              <li><a href="https://www.youtube.com/watch?v=NN9nZ34-PSE">Plz Don’t Be Sad</a><span aria-hidden="true">✦</span></li>
+              <li><a href="https://www.youtube.com/watch?v=l_8NdAM7ejU">Given-Taken</a><span aria-hidden="true">✦</span></li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </section>
+    <a class="education-back" href="index.html#portfolio-folder">Back to the folder</a>
   </main>
+  <script src="scripts/education.js" defer></script>
 </body>
 </html>
