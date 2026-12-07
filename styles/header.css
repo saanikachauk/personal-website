@@ -1,4 +1,5 @@
 .portfolio-header {
+  font-family: "DM Sans", system-ui, sans-serif;
   position: sticky;
   top: 0;
   z-index: 2;
@@ -30,7 +31,7 @@
 
 .portfolio-name {
   flex: none;
-  font: clamp(1.65rem, 3vw, 2.25rem)/1 Winkle, system-ui, sans-serif;
+  font: 700 clamp(1.65rem, 3vw, 2.25rem)/1 "DM Sans", system-ui, sans-serif;
 }
 
 #portfolio-folder {
