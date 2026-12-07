@@ -1,0 +1,191 @@
+.folder-stage {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: stretch;
+  padding: 1rem;
+  background: var(--paper);
+}
+
+.portfolio-folder {
+  position: relative;
+  min-height: 24rem;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto minmax(0, 1fr);
+  justify-items: center;
+  padding-block: 1rem;
+  color: var(--indigo);
+}
+
+.portfolio-folder summary {
+  position: relative;
+  z-index: 1;
+  grid-row: 2;
+  display: grid;
+  justify-items: center;
+  gap: .9rem;
+  padding: .65rem 1rem;
+  list-style: none;
+  cursor: pointer;
+  border-radius: .75rem;
+}
+
+.portfolio-folder summary::-webkit-details-marker { display: none; }
+.portfolio-folder summary:focus-visible,
+.folder-items a:focus-visible { outline: 2px solid var(--indigo); outline-offset: 4px; }
+
+.folder-art {
+  position: relative;
+  isolation: isolate;
+  width: clamp(9rem, 26vw, 12rem);
+  aspect-ratio: 1.38;
+  perspective: 24rem;
+  transition: transform .2s ease;
+}
+
+.portfolio-folder summary:hover .folder-art { transform: translateY(-.2rem); }
+.folder-art > span { position: absolute; display: block; }
+
+.folder-back {
+  inset: 17% 0 0;
+  border: 2px solid var(--indigo);
+  border-radius: .55rem;
+  background: #5a91d3;
+}
+
+.folder-back::before {
+  content: "";
+  position: absolute;
+  top: -.95rem;
+  left: -2px;
+  width: 42%;
+  height: .95rem;
+  border: 2px solid var(--indigo);
+  border-bottom: 0;
+  border-radius: .5rem .65rem 0 0;
+  background: inherit;
+}
+
+.folder-page {
+  inset: 25% 11% 5%;
+  border: 2px solid var(--indigo);
+  border-radius: .4rem;
+  background: var(--paper);
+  transition: transform .25s ease;
+}
+
+.folder-front {
+  inset: 30% 0 0;
+  transform-origin: bottom center;
+  border: 2px solid var(--indigo);
+  border-radius: .55rem;
+  background: var(--blue);
+  box-shadow: 0 .3rem 0 rgb(34 46 80 / 14%);
+  transition: transform .3s ease;
+}
+
+.portfolio-folder[open]:not([data-closing]) .folder-front { transform: rotateX(-43deg); }
+.portfolio-folder[open]:not([data-closing]) .folder-page { transform: translateY(-17%); }
+.folder-action { font: 700 .9rem/1.2 ui-monospace, monospace; }
+.folder-close-label,
+.portfolio-folder[open] .folder-open-label { display: none; }
+.portfolio-folder[open] .folder-close-label { display: inline; }
+
+.folder-items {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  text-align: center;
+}
+
+.portfolio-folder:not([open]) .folder-items { display: none; }
+
+.folder-items a {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  transform: translate(-50%, -50%);
+  display: grid;
+  justify-items: center;
+  gap: .65rem;
+  padding: .45rem;
+  border-radius: .4rem;
+  color: inherit;
+  font: clamp(1rem, 2.4vw, 1.6rem)/1.2 Winkle, ui-monospace, monospace;
+  text-decoration: none;
+  white-space: nowrap;
+  pointer-events: auto;
+  animation: folder-pop .72s cubic-bezier(.2, .8, .25, 1) var(--delay, 0s) both;
+}
+
+.folder-items a:nth-child(1) { --x: 19%; --y: 23%; }
+.folder-items a:nth-child(2) { --x: 81%; --y: 20%; --delay: .06s; }
+.folder-items a:nth-child(3) { --x: 22%; --y: 77%; --delay: .12s; }
+.folder-items a:nth-child(4) { --x: 79%; --y: 80%; --delay: .18s; }
+.folder-items a:hover { text-decoration: underline; text-underline-offset: .22em; }
+
+.folder-icon {
+  display: block;
+  width: clamp(3.7rem, 12vw, 8.5rem);
+  height: clamp(3.7rem, min(12vw, 17svh), 8.5rem);
+  object-fit: contain;
+  object-position: center bottom;
+  transform: scale(var(--icon-scale, 1));
+  transform-origin: center bottom;
+}
+
+.folder-items a[href="experience.html"] { --icon-scale: 1.13; }
+.folder-items a[href="education.html"] { --icon-scale: 1.24; }
+.folder-items a[href="contact.html"] { --icon-scale: 1.15; }
+
+@keyframes folder-pop {
+  0% {
+    left: 50%;
+    top: 49%;
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(.2);
+  }
+  16% { opacity: 1; }
+  74% {
+    left: var(--x);
+    top: var(--y);
+    transform: translate(-50%, -50%) scale(1.16);
+  }
+  100% { transform: translate(-50%, -50%) scale(1); }
+}
+
+/* Use a separate animation name so closing restarts the same motion in reverse. */
+.portfolio-folder[data-closing] .folder-items a {
+  animation-name: folder-return;
+  animation-direction: reverse;
+  animation-delay: calc(.18s - var(--delay, 0s));
+}
+
+@keyframes folder-return {
+  0% {
+    left: 50%;
+    top: 49%;
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(.2);
+  }
+  16% { opacity: 1; }
+  74% {
+    left: var(--x);
+    top: var(--y);
+    transform: translate(-50%, -50%) scale(1.16);
+  }
+  100% { transform: translate(-50%, -50%) scale(1); }
+}
+
+@media (max-width: 30rem) {
+  .folder-items a:nth-child(odd) { --x: 25%; }
+  .folder-items a:nth-child(even) { --x: 75%; }
+  .folder-items a:nth-child(-n + 2) { --y: 19%; }
+  .folder-items a:nth-child(n + 3) { --y: 81%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .folder-items a,
+  .portfolio-folder[data-closing] .folder-items a { animation: none; }
+  .folder-art, .folder-page, .folder-front { transition: none; }
+}

@@ -1,7 +1,8 @@
 .projects {
   position: relative;
   display: grid;
-  min-height: 62svh;
+  min-height: 100vh;
+  min-height: 100svh;
   align-content: center;
   justify-items: center;
   gap: 1rem;
@@ -11,5 +12,48 @@
   text-align: center;
 }
 
-.projects h2 { margin: 0; font-size: clamp(1.6rem, 5vw, 2.5rem); }
+.projects h1 { margin: 0; font-size: clamp(1.6rem, 5vw, 2.5rem); }
 .projects a { color: inherit; text-underline-offset: .22em; }
+
+.project-note,
+.experience-note {
+  position: relative;
+  width: min(100%, 25rem);
+  margin-block: 1rem;
+  padding: 2rem 1.25rem;
+  border: 1px solid var(--indigo);
+  background: var(--paper);
+  box-shadow: .3rem .35rem 0 var(--indigo);
+}
+
+.project-note { transform: rotate(-2deg); }
+
+.project-note::before {
+  content: "";
+  position: absolute;
+  top: -.7rem;
+  left: 50%;
+  width: 5.25rem;
+  height: 1.4rem;
+  background: repeating-linear-gradient(110deg, #b7d4ff 0 4px, #c9dfff 4px 8px);
+  clip-path: polygon(0 0, 100% 0, 96% 24%, 100% 48%, 96% 74%, 100% 100%, 0 100%, 4% 76%, 0 52%, 4% 26%);
+  transform: translateX(-50%) rotate(6deg);
+  pointer-events: none;
+}
+
+.experience-note {
+  display: grid;
+  grid-template-columns: 4rem 1fr;
+  align-items: center;
+  gap: 1rem;
+  text-align: left;
+  transform: rotate(1deg);
+}
+
+.experience-note img {
+  width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;
+}
+
+.experience-note p { margin: 0; }
