@@ -79,10 +79,7 @@
 }
 
 .about-study { margin: 0; padding-top: .7rem; border-top: 1px solid currentColor; }
-.about-study div { display: grid; grid-template-columns: 5rem minmax(0, 1fr); gap: .5rem; }
-.about-study div + div { margin-top: .3rem; }
-.about-study dt { font-weight: 700; }
-.about-study dd { margin: 0; }
+.about-study p { margin: 0; font-size: 1rem; }
 
 .about-polaroid {
   position: relative;

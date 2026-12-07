@@ -117,3 +117,10 @@
   text-underline-offset: .22em;
 }
 .education-icon-link:hover { color: #28568b; }
+
+.education-gallery .education-motion-group img {
+  width: auto;
+  height: clamp(9rem, 18vw, 12rem);
+  aspect-ratio: auto;
+  object-fit: contain;
+}
